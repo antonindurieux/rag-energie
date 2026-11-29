@@ -1,0 +1,22 @@
+stages:
+  download:
+    cmd: python scripts/download_corpus.py
+    deps:
+      - data/sources.yaml
+      - scripts/download_corpus.py
+      - src/rag_energie/corpus.py
+    outs:
+      - data/raw
+    metrics:
+      - data/corpus.lock.json:
+          cache: false
+
+  inventory:
+    cmd: python scripts/inventory_corpus.py
+    deps:
+      - data/raw
+      - scripts/inventory_corpus.py
+      - src/rag_energie/inventory.py
+    outs:
+      - data/interim/inventory.csv:
+          cache: false

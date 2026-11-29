@@ -1,0 +1,98 @@
+# Corpus manifest: public French documents on building energy regulation.
+# Each entry is downloaded to data/raw/<id>.pdf by scripts/download_corpus.py.
+# Add `sha256:` to an entry once you have checked a document, so that a silent
+# change of the file on the publisher's side is detected on the next run.
+
+sources:
+  # --- DPE (diagnostic de performance énergétique) ---------------------------
+  - id: dpe-guide-diagnostiqueurs-v3
+    title: "Guide à l'attention des diagnostiqueurs - DPE (v3)"
+    publisher: Ministère de la Transition écologique
+    topic: dpe
+    doc_type: guide
+    url: https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/v3_guidedpe.pdf
+
+  - id: dpe-arrete-2021-03-31-consolide
+    title: "Arrêté du 31 mars 2021 relatif au DPE des bâtiments d'habitation (version consolidée)"
+    publisher: Ministère de la Transition écologique
+    topic: dpe
+    doc_type: regulation
+    url: https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/consolide_arrete_du_31_03_2021_relatif_au_dpe_habitation.pdf
+
+  - id: dpe-arrete-2021-03-31-annexes
+    title: "Annexes consolidées de l'arrêté du 31 mars 2021 (méthode 3CL-DPE)"
+    publisher: Ministère de la Transition écologique
+    topic: dpe
+    doc_type: regulation
+    url: https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/consolide_annexes_arrete_du_31_03_2021_relatif_au_dpe_habitation.pdf
+
+  - id: dpe-guide-recommandations-travaux
+    title: "Guide de recommandations de travaux pour les diagnostiqueurs"
+    publisher: Ministère de la Transition écologique
+    topic: dpe
+    doc_type: guide
+    url: https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/guide_recommandations_travaux_diagnostiqueurs_vf.pdf
+
+  - id: dpe-notice-arrete-2021-10-08
+    title: "Notice explicative de l'arrêté du 8 octobre 2021 (modalités de calcul du DPE)"
+    publisher: Ministère de la Transition écologique
+    topic: dpe
+    doc_type: guide
+    url: https://www.ecologie.gouv.fr/sites/default/files/notice_explicative_DPE_arrete_8_octobre_2021_calcul_etablissement.pdf
+
+  - id: dpe-note-technique-opendata-v2
+    title: "DPE - Note technique Open Data (V2)"
+    publisher: ADEME
+    topic: dpe
+    doc_type: technical_note
+    url: https://data.ademe.fr/data-fair/api/v1/datasets/dpe-v2-tertiaire-2/metadata-attachments/ADEME%20-%20DPE%20-%20Note%20technique%20Opendata%20-%20V2.pdf
+
+  # --- Dispositif Éco Énergie Tertiaire (décret tertiaire) -------------------
+  - id: eet-guide-utilisateur-operat-v1-1
+    title: "Guide utilisateur OPERAT (v1.1)"
+    publisher: ADEME (diffusé par la DREAL Occitanie)
+    topic: tertiaire
+    doc_type: guide
+    url: https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/guide_utilisateur_operat_-_v1_1.pdf
+
+  - id: eet-faq-2020-06-18
+    title: "FAQ Éco Énergie Tertiaire (18 juin 2020)"
+    publisher: Ministère de la Transition écologique (diffusé par la préfecture des Ardennes)
+    topic: tertiaire
+    doc_type: faq
+    url: https://www.ardennes.gouv.fr/contenu/telechargement/7287/55264/file/faq_eco_energie_tertiaire-2020-06-18.pdf
+
+  - id: eet-faq-valeurs-absolues
+    title: "FAQ sur les valeurs absolues (VNB / VLA)"
+    publisher: DRIEAT Île-de-France
+    topic: tertiaire
+    doc_type: faq
+    url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/trame_faq_vnb_vla_-_vf.pdf
+
+  - id: eet-decryptage
+    title: "Décryptage du dispositif Éco Énergie Tertiaire"
+    publisher: DEAL La Réunion
+    topic: tertiaire
+    doc_type: guide
+    url: https://www.reunion.developpement-durable.gouv.fr/IMG/pdf/decryptage_eet.pdf
+
+  - id: eet-plaquette-5p
+    title: "Éco Énergie Tertiaire en 5 pages"
+    publisher: DREAL Grand Est
+    topic: tertiaire
+    doc_type: guide
+    url: https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/ecoenergietertiaire-5p.pdf
+
+  - id: eet-accompagnement-commerces
+    title: "Éco Énergie Tertiaire : accompagnement des commerces"
+    publisher: Ministère de la Transition écologique
+    topic: tertiaire
+    doc_type: guide
+    url: https://www.ecologie.gouv.fr/sites/default/files/documents/EcoEnergieTertiaire_Accompagnement%20commerces.pdf
+
+  - id: eet-rapport-comite-engagement
+    title: "Rapport du comité d'engagement pour la performance des bâtiments tertiaires"
+    publisher: Plan Bâtiment Durable
+    topic: tertiaire
+    doc_type: report
+    url: https://www.planbatimentdurable.developpement-durable.gouv.fr/IMG/pdf/rapport_comite_d_engagement_pour_la_performance_des_batiments_tertiaires.pdf
