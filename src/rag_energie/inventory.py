@@ -12,7 +12,7 @@ from pypdf import PdfReader
 LOW_TEXT_THRESHOLD = 200
 
 
-def inventory_pdf(path: Path) -> dict:
+def inventory_pdf(path: Path) -> dict[str, str | int | float]:
     reader = PdfReader(path)
     chars_per_page = [len(page.extract_text() or "") for page in reader.pages]
     n_pages = len(chars_per_page)
@@ -26,7 +26,7 @@ def inventory_pdf(path: Path) -> dict:
     }
 
 
-def inventory_dir(raw_dir: Path, out_csv: Path) -> list[dict]:
+def inventory_dir(raw_dir: Path, out_csv: Path) -> list[dict[str, str | int | float]]:
     rows = [inventory_pdf(p) for p in sorted(raw_dir.glob("*.pdf"))]
     out_csv.parent.mkdir(parents=True, exist_ok=True)
     fields = ["id", "pages", "chars", "low_text_pages", "low_text_share"]

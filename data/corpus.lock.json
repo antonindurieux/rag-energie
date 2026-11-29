@@ -1,0 +1,132 @@
+[
+  {
+    "id": "dpe-guide-diagnostiqueurs-v3",
+    "url": "https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/v3_guidedpe.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/dpe-guide-diagnostiqueurs-v3.pdf",
+    "sha256": "d578b558cb270adf10f46da5fa464841f67f6dd763cadd30b31e4261bcdc1b6e",
+    "size_bytes": 7186952,
+    "retrieved_at": "2026-11-29T20:56:03+00:00",
+    "error": null
+  },
+  {
+    "id": "dpe-arrete-2021-03-31-consolide",
+    "url": "https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/consolide_arrete_du_31_03_2021_relatif_au_dpe_habitation.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/dpe-arrete-2021-03-31-consolide.pdf",
+    "sha256": "b73fc6bc9faa9f9d8bee201f8373c39375e984cca5f3a23a89a12efd9a8d99b5",
+    "size_bytes": 419115,
+    "retrieved_at": "2026-11-29T20:56:05+00:00",
+    "error": null
+  },
+  {
+    "id": "dpe-arrete-2021-03-31-annexes",
+    "url": "https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/consolide_annexes_arrete_du_31_03_2021_relatif_au_dpe_habitation.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/dpe-arrete-2021-03-31-annexes.pdf",
+    "sha256": "f0481e8870493f9b33d8b1b85c5b55b7a6d460bd467de91505940b35117abf7a",
+    "size_bytes": 3160061,
+    "retrieved_at": "2026-11-29T20:56:05+00:00",
+    "error": null
+  },
+  {
+    "id": "dpe-guide-recommandations-travaux",
+    "url": "https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/guide_recommandations_travaux_diagnostiqueurs_vf.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/dpe-guide-recommandations-travaux.pdf",
+    "sha256": "1ea6efbacd3d301e2023a081bc38545b020d8702e7cab92a416f85d4cd3bcfca",
+    "size_bytes": 2961378,
+    "retrieved_at": "2026-11-29T20:56:06+00:00",
+    "error": null
+  },
+  {
+    "id": "dpe-notice-arrete-2021-10-08",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/notice_explicative_DPE_arrete_8_octobre_2021_calcul_etablissement.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/dpe-notice-arrete-2021-10-08.pdf",
+    "sha256": "c1d135f7c26e5893b1e55fccec14e7c7bd023589fcc17a7fae985d45ba97c0e5",
+    "size_bytes": 683758,
+    "retrieved_at": "2026-11-29T20:56:06+00:00",
+    "error": null
+  },
+  {
+    "id": "dpe-comprendre-mon-dpe",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Comprendre mon DPE.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/dpe-comprendre-mon-dpe.pdf",
+    "sha256": "cd8a03a89ba209e769850b4a57e8f528a675b798c185c9027eab3f16e75dcf40",
+    "size_bytes": 1087464,
+    "retrieved_at": "2026-11-29T20:56:06+00:00",
+    "error": null
+  },
+  {
+    "id": "eet-guide-utilisateur-operat-v1-1",
+    "url": "https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/guide_utilisateur_operat_-_v1_1.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/eet-guide-utilisateur-operat-v1-1.pdf",
+    "sha256": "ca56432d53d8e9a55315caab73e8ceff9ea4e06054c4c2b2f3b09259e88bcf62",
+    "size_bytes": 13957892,
+    "retrieved_at": "2026-11-29T20:56:06+00:00",
+    "error": null
+  },
+  {
+    "id": "eet-faq-2020-06-18",
+    "url": "https://www.ardennes.gouv.fr/contenu/telechargement/7287/55264/file/faq_eco_energie_tertiaire-2020-06-18.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/eet-faq-2020-06-18.pdf",
+    "sha256": "a9e4396f68f734650ef25374c52fe36724cece9882b7de2d09ac5b340619e202",
+    "size_bytes": 912207,
+    "retrieved_at": "2026-11-29T20:56:09+00:00",
+    "error": null
+  },
+  {
+    "id": "eet-faq-questions-reponses",
+    "url": "https://www.normandie.developpement-durable.gouv.fr/IMG/pdf/questionsreponses_eet-20220614.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/eet-faq-questions-reponses.pdf",
+    "sha256": "f2b5c9ce2b32bcd33c251ffa0bb923f1f8b650181bee61191d6227b9b5755eab",
+    "size_bytes": 215840,
+    "retrieved_at": "2026-11-29T20:56:09+00:00",
+    "error": null
+  },
+  {
+    "id": "eet-decryptage",
+    "url": "https://www.reunion.developpement-durable.gouv.fr/IMG/pdf/decryptage_eet.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/eet-decryptage.pdf",
+    "sha256": "405c3089c35dec6065ac8a861c3d50a88c33a9d1f674ce8331fd7e2f80362cd3",
+    "size_bytes": 673788,
+    "retrieved_at": "2026-11-29T20:56:10+00:00",
+    "error": null
+  },
+  {
+    "id": "eet-plaquette-5p",
+    "url": "https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/ecoenergietertiaire-5p.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/eet-plaquette-5p.pdf",
+    "sha256": "51f110e9327094a74f6368669f05340d8f1fd2e738bfa2b884a2c15157ae47c0",
+    "size_bytes": 1333597,
+    "retrieved_at": "2026-11-29T20:56:10+00:00",
+    "error": null
+  },
+  {
+    "id": "eet-accompagnement-commerces",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/EcoEnergieTertiaire_Accompagnement%20commerces.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/eet-accompagnement-commerces.pdf",
+    "sha256": "2816040be2e85502566d57796f46340d5e41da95620f7edb22d878aac2d33941",
+    "size_bytes": 224782,
+    "retrieved_at": "2026-11-29T20:56:11+00:00",
+    "error": null
+  },
+  {
+    "id": "eet-rapport-comite-engagement",
+    "url": "https://www.planbatimentdurable.developpement-durable.gouv.fr/IMG/pdf/rapport_comite_d_engagement_pour_la_performance_des_batiments_tertiaires.pdf",
+    "status": "downloaded",
+    "path": "/home/antonin/repos/projet-rag-energie/data/raw/eet-rapport-comite-engagement.pdf",
+    "sha256": "61b11006606912e00e83a1b847744551403bfbaf7fc99003d4e0e6b2d433a85f",
+    "size_bytes": 663512,
+    "retrieved_at": "2026-11-29T20:56:11+00:00",
+    "error": null
+  }
+]

@@ -11,6 +11,7 @@ sources:
     topic: dpe
     doc_type: guide
     url: https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/v3_guidedpe.pdf
+    sha256: d578b558cb270adf10f46da5fa464841f67f6dd763cadd30b31e4261bcdc1b6e
 
   - id: dpe-arrete-2021-03-31-consolide
     title: "Arrêté du 31 mars 2021 relatif au DPE des bâtiments d'habitation (version consolidée)"
@@ -18,6 +19,7 @@ sources:
     topic: dpe
     doc_type: regulation
     url: https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/consolide_arrete_du_31_03_2021_relatif_au_dpe_habitation.pdf
+    sha256: b73fc6bc9faa9f9d8bee201f8373c39375e984cca5f3a23a89a12efd9a8d99b5
 
   - id: dpe-arrete-2021-03-31-annexes
     title: "Annexes consolidées de l'arrêté du 31 mars 2021 (méthode 3CL-DPE)"
@@ -25,6 +27,7 @@ sources:
     topic: dpe
     doc_type: regulation
     url: https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/consolide_annexes_arrete_du_31_03_2021_relatif_au_dpe_habitation.pdf
+    sha256: f0481e8870493f9b33d8b1b85c5b55b7a6d460bd467de91505940b35117abf7a
 
   - id: dpe-guide-recommandations-travaux
     title: "Guide de recommandations de travaux pour les diagnostiqueurs"
@@ -32,6 +35,7 @@ sources:
     topic: dpe
     doc_type: guide
     url: https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/guide_recommandations_travaux_diagnostiqueurs_vf.pdf
+    sha256: 1ea6efbacd3d301e2023a081bc38545b020d8702e7cab92a416f85d4cd3bcfca
 
   - id: dpe-notice-arrete-2021-10-08
     title: "Notice explicative de l'arrêté du 8 octobre 2021 (modalités de calcul du DPE)"
@@ -39,13 +43,15 @@ sources:
     topic: dpe
     doc_type: guide
     url: https://www.ecologie.gouv.fr/sites/default/files/notice_explicative_DPE_arrete_8_octobre_2021_calcul_etablissement.pdf
+    sha256: c1d135f7c26e5893b1e55fccec14e7c7bd023589fcc17a7fae985d45ba97c0e5
 
-  - id: dpe-note-technique-opendata-v2
-    title: "DPE - Note technique Open Data (V2)"
+  - id: dpe-comprendre-mon-dpe
+    title: "Comprendre mon DPE"
     publisher: ADEME
     topic: dpe
     doc_type: technical_note
-    url: https://data.ademe.fr/data-fair/api/v1/datasets/dpe-v2-tertiaire-2/metadata-attachments/ADEME%20-%20DPE%20-%20Note%20technique%20Opendata%20-%20V2.pdf
+    url: https://www.ecologie.gouv.fr/sites/default/files/documents/Comprendre mon DPE.pdf
+    sha256: cd8a03a89ba209e769850b4a57e8f528a675b798c185c9027eab3f16e75dcf40
 
   # --- Dispositif Éco Énergie Tertiaire (décret tertiaire) -------------------
   - id: eet-guide-utilisateur-operat-v1-1
@@ -54,6 +60,7 @@ sources:
     topic: tertiaire
     doc_type: guide
     url: https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/guide_utilisateur_operat_-_v1_1.pdf
+    sha256: ca56432d53d8e9a55315caab73e8ceff9ea4e06054c4c2b2f3b09259e88bcf62
 
   - id: eet-faq-2020-06-18
     title: "FAQ Éco Énergie Tertiaire (18 juin 2020)"
@@ -61,13 +68,15 @@ sources:
     topic: tertiaire
     doc_type: faq
     url: https://www.ardennes.gouv.fr/contenu/telechargement/7287/55264/file/faq_eco_energie_tertiaire-2020-06-18.pdf
+    sha256: a9e4396f68f734650ef25374c52fe36724cece9882b7de2d09ac5b340619e202
 
-  - id: eet-faq-valeurs-absolues
-    title: "FAQ sur les valeurs absolues (VNB / VLA)"
-    publisher: DRIEAT Île-de-France
+  - id: eet-faq-questions-reponses
+    title: "Webinaire Éco Énergie Tertiaire"
+    publisher: DREAL Normandie
     topic: tertiaire
     doc_type: faq
-    url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/trame_faq_vnb_vla_-_vf.pdf
+    url: https://www.normandie.developpement-durable.gouv.fr/IMG/pdf/questionsreponses_eet-20220614.pdf
+    sha256: f2b5c9ce2b32bcd33c251ffa0bb923f1f8b650181bee61191d6227b9b5755eab
 
   - id: eet-decryptage
     title: "Décryptage du dispositif Éco Énergie Tertiaire"
@@ -75,6 +84,7 @@ sources:
     topic: tertiaire
     doc_type: guide
     url: https://www.reunion.developpement-durable.gouv.fr/IMG/pdf/decryptage_eet.pdf
+    sha256: 405c3089c35dec6065ac8a861c3d50a88c33a9d1f674ce8331fd7e2f80362cd3
 
   - id: eet-plaquette-5p
     title: "Éco Énergie Tertiaire en 5 pages"
@@ -82,6 +92,7 @@ sources:
     topic: tertiaire
     doc_type: guide
     url: https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/ecoenergietertiaire-5p.pdf
+    sha256: 51f110e9327094a74f6368669f05340d8f1fd2e738bfa2b884a2c15157ae47c0
 
   - id: eet-accompagnement-commerces
     title: "Éco Énergie Tertiaire : accompagnement des commerces"
@@ -89,6 +100,7 @@ sources:
     topic: tertiaire
     doc_type: guide
     url: https://www.ecologie.gouv.fr/sites/default/files/documents/EcoEnergieTertiaire_Accompagnement%20commerces.pdf
+    sha256: 2816040be2e85502566d57796f46340d5e41da95620f7edb22d878aac2d33941
 
   - id: eet-rapport-comite-engagement
     title: "Rapport du comité d'engagement pour la performance des bâtiments tertiaires"
@@ -96,3 +108,18 @@ sources:
     topic: tertiaire
     doc_type: report
     url: https://www.planbatimentdurable.developpement-durable.gouv.fr/IMG/pdf/rapport_comite_d_engagement_pour_la_performance_des_batiments_tertiaires.pdf
+    sha256: 61b11006606912e00e83a1b847744551403bfbaf7fc99003d4e0e6b2d433a85f
+
+  - id: eet-article-r174-22
+    title: "Code de la construction et de l'habitation - Article R174-22"
+    publisher: Legifrance
+    topic: tertiaire
+    doc_type: regulation
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043819501/2026-11-29
+
+  - id: eet-arrete-10-avril-2020
+    title: "Arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire"
+    publisher: Legifrance
+    topic: tertiaire
+    doc_type: regulation
+    url: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041842389/

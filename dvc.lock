@@ -1,0 +1,48 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python scripts/download_corpus.py
+    deps:
+    - path: data/sources.yaml
+      hash: md5
+      md5: dce4abcb6f9e853b8e3b9df1ea19fd00
+      size: 6048
+    - path: scripts/download_corpus.py
+      hash: md5
+      md5: af73e76c8b615f7fa8494feaf23faf69
+      size: 1466
+    - path: src/rag_energie/corpus.py
+      hash: md5
+      md5: 55918b2339a7e3aae12ec43e1833fa5e
+      size: 3793
+    outs:
+    - path: data/corpus.lock.json
+      hash: md5
+      md5: 9f0b351bc31e0c6bd42764d2a73da64c
+      size: 6049
+    - path: data/raw
+      hash: md5
+      md5: 04bd69e49e9dd93419f1b4bf03aea3f6.dir
+      size: 34013045
+      nfiles: 15
+  inventory:
+    cmd: python scripts/inventory_corpus.py
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: 04bd69e49e9dd93419f1b4bf03aea3f6.dir
+      size: 34013045
+      nfiles: 15
+    - path: scripts/inventory_corpus.py
+      hash: md5
+      md5: 8fd31feacb1e9cb40cf323f2852e8d5f
+      size: 669
+    - path: src/rag_energie/inventory.py
+      hash: md5
+      md5: 294d9ee52e293bcfbb95131dfd723e48
+      size: 1345
+    outs:
+    - path: data/interim/inventory.csv
+      hash: md5
+      md5: fb8661bacfc08119f858d046094e11b6
+      size: 688
