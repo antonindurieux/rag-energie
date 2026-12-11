@@ -5,6 +5,7 @@ description = "RAG over French building energy regulation, with rigorous evaluat
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "pydantic>=2.7",
     "pypdf>=5.0",
     "pyyaml>=6.0",
     "requests>=2.32",
